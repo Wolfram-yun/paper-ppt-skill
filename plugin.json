@@ -1,0 +1,9 @@
+{
+  "name": "paper-ppt-skill",
+  "displayName": "Journal Club Paper PPT & Script",
+  "description": "Convert scientific paper PDFs into editable bilingual journal-club PowerPoint decks (.pptx) with lossless srcRect figure crops, collision/bounds audits, and synchronized Chinese presenter script documents (.docx).",
+  "suggestedPrompts": [
+    "Use paper-ppt to convert this paper PDF into a journal-club PPTX deck and speaker script DOCX",
+    "Run paper-ppt Mode B to polish and re-index my manually edited PPTX deck"
+  ]
+}
